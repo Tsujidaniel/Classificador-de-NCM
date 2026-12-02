@@ -1,0 +1,4 @@
+# envorionments
+.env
+.env.txt
+__pycache__/
